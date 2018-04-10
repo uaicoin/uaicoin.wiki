@@ -1,4 +1,4 @@
-Welcome to the uaicoin wiki!
+# Welcome to the uaicoin wiki!
 
 # Getting Started
 
