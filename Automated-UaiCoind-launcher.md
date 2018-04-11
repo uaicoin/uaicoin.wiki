@@ -5,10 +5,13 @@ This method will work on (most) CryptoNote coins, if you edit slightly the scrip
 
 ## Steps:
 
-Launc
+Launch a new instance and choose Ubuntu Server 16.04 LTS
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.22.png)
 
+Choose your prefered instance type
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.31.png)
+
+Under the `Configure Instance` tab, scroll and expand the `Advances Details` box.
 
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.13.51.png)
 
