@@ -5,7 +5,7 @@ This method will work on (most) CryptoNote coins, if you edit slightly the scrip
 
 ## Steps:
 
-
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.22.png)
 
 ## Additional resources:
 
