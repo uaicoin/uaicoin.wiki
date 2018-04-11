@@ -14,7 +14,7 @@ Choose your prefered instance type
 Under the `Configure Instance` tab, scroll and expand the `Advances Details` box.
 User Data: `as text`
 Script:
-`
+```
 #!/usr/bin/env bash
 # use this installer to download and run uaicoind at system startup
 # supports Ubuntu 16 LTS
@@ -25,7 +25,7 @@ export CXXFLAGS="-std=gnu++11"
 wget https://github.com/uaicoin/uaicoin/releases/download/v0.4.2.3/UaiCoin-v0.4.2.3-Linux.tar.gz
 tar -xf UaiCoin-v0.4.2.3-Linux.tar.gz
 ./UaiCoind --enable-cors="*" --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=21898 --no-console
-`
+```
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.13.51.png)
 
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.04.png)
