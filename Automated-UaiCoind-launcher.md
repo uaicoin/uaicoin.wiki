@@ -11,8 +11,10 @@ Launch a new instance and choose Ubuntu Server 16.04 LTS
 Choose your prefered instance type
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.31.png)
 
-Under the `Configure Instance` tab, scroll and expand the `Advances Details` box.
+Under the `Configure Instance` tab, scroll and expand the `Advanced Details` box.
+
 User Data: `as text`
+
 Script:
 ```
 #!/usr/bin/env bash
@@ -26,6 +28,9 @@ wget https://github.com/uaicoin/uaicoin/releases/download/v0.4.2.3/UaiCoin-v0.4.
 tar -xf UaiCoin-v0.4.2.3-Linux.tar.gz
 ./UaiCoind --enable-cors="*" --enable_blockexplorer --rpc-bind-ip=0.0.0.0 --rpc-bind-port=21898 --no-console
 ```
+### WARNING: This script is maybe outdated by the time you read this, see the (maybe) updated version at: https://github.com/uaicoin/uaicoin/blob/master/startup.sh
+
+(TODO: Get automatically the latest version because now you need to type in the exact version number, in the future it shall pull the latest Linux release.)
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.13.51.png)
 
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.04.png)
