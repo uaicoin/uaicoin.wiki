@@ -33,10 +33,21 @@ tar -xf UaiCoin-v0.4.2.3-Linux.tar.gz
 (TODO: Get automatically the latest version because now you need to type in the exact version number, in the future it shall pull the latest Linux release.)
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.13.51.png)
 
+Open the following ports:
+
+```
+22
+21897
+21898
+```
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.04.png)
 
+Review the instance launch configuration. Your ports shall be listed and in the user data you will see weirdo encoded string, this is normal
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.29.png)
 
+WAIT for at least 15 minutes in case of an ec2.micro. That may be more or less depending on your instance type and the size of the blockchain. 
+
+Once you see that the instance has been booted up and that the post boot checks have completed - wait - then you can access the API just to check everything is fine by going to: `http://instance-ip:21898/getinfo`
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.18.21.png)
 
 ## Additional resources:
