@@ -7,6 +7,16 @@ This method will work on (most) CryptoNote coins, if you edit slightly the scrip
 
 ![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.22.png)
 
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.11.31.png)
+
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.13.51.png)
+
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.04.png)
+
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.15.29.png)
+
+![](https://raw.githubusercontent.com/uaicoin/branding/master/startup-ec2/Screen%20Shot%202018-04-10%20at%2023.18.21.png)
+
 ## Additional resources:
 
 https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-install-startup-linux.html
